@@ -22,8 +22,8 @@ export const GAME = {
   },
 
   firestore: false,
-  apiUrl: 'https://tower-api.vercel.app/api/game',
-  origins: ['https://tower-api.vercel.app'],
+  apiUrl: 'https://tower-taupe-chi.vercel.app/api/game',
+  origins: ['https://tower-taupe-chi.vercel.app'],
 
   csp: { play: null },
 
