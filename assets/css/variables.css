@@ -1,0 +1,96 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f0fdfa;
+  --secondary-bg: #ccfbf1;
+  --card-bg: #ffffff;
+  --text: #042f2e;
+  --meta-text: rgba(4, 47, 46, 0.7);
+  --border: #99f6e4;
+  --header-color: #042f2e;
+  --accent: #14b8a6;
+  --accent-strong: #0f766e;
+  --accent-fill: #0f766e;
+  --on-accent: #ffffff;
+  --focus-ring: #0f766e;
+  --accent-soft: #2dd4bf;
+  --button-bg: #0f766e;
+  --button-bg-hover: #115e59;
+  --button-text: #ffffff;
+  --button-secondary-bg: #ccfbf1;
+  --button-secondary-bg-hover: #99f6e4;
+  --button-secondary-text: #042f2e;
+  --overlay-bg: rgba(240, 253, 250, 0.8);
+  --modal-bg: #ffffff;
+  --modal-text: #042f2e;
+  --shadow-soft: 0 10px 30px rgba(20, 184, 166, 0.22), 0 2px 8px rgba(4, 47, 46, 0.08);
+  --shape-large: 22px;
+  --font-family: ProductSansRegular, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ground-text: rgba(204, 251, 241, 0.62);
+  --runner: #cbd5e1;
+  --runner-dark: #64748b;
+  --visor: #38bdf8;
+  --scarf: #f97316;
+  --hazard: #22d3ee;
+  --hazard-dark: #0e7490;
+  --hazard-light: #cffafe;
+  --coin: #fbbf24;
+  --coin-dark: #d97706;
+  --sky-text: var(--text);
+  --sky-meta: var(--meta-text);
+  --rank-1: #a15c07;
+  --rank-2: #536274;
+  --rank-3: #9a3412;
+  --tag-event: #a85a0b;
+  --tag-fix: #2b7a52;
+  --tag-news: #2f63b8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #06191a;
+    --secondary-bg: #0a2426;
+    --card-bg: #0d2e30;
+    --text: #ccfbf1;
+    --meta-text: rgba(204, 251, 241, 0.55);
+    --border: #134e4a;
+    --header-color: #ccfbf1;
+    --accent: #5eead4;
+    --accent-strong: #2dd4bf;
+    --accent-soft: #99f6e4;
+    --accent-fill: #2dd4bf;
+    --on-accent: #06191a;
+    --focus-ring: #99f6e4;
+    --rank-1: #fbbf24;
+    --rank-2: #a9b6c6;
+    --rank-3: #e08a4a;
+    --tag-event: #e8a35a;
+    --tag-fix: #5fc08f;
+    --tag-news: #7fa8ea;
+    --button-bg: #2dd4bf;
+    --button-bg-hover: #5eead4;
+    --button-text: #06191a;
+    --button-secondary-bg: #0f3033;
+    --button-secondary-bg-hover: #134e4a;
+    --button-secondary-text: #ccfbf1;
+    --overlay-bg: rgba(4, 22, 23, 0.82);
+    --modal-bg: #0d2e30;
+    --modal-text: #ccfbf1;
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.3);
+    --runner: #e2e8f0;
+    --runner-dark: #64748b;
+    --visor: #38bdf8;
+    --hazard: #22d3ee;
+    --hazard-dark: #0e7490;
+    --hazard-light: #cffafe;
+  }
+}
+
+[data-sky="dark"] {
+  --sky-text: #ccfbf1;
+  --sky-meta: rgba(204, 251, 241, 0.7);
+}
+
+[data-sky="light"] {
+  --sky-text: #134e4a;
+  --sky-meta: rgba(19, 78, 74, 0.7);
+}
