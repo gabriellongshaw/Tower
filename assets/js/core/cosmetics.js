@@ -46,6 +46,10 @@ export const BURSTS = [
 
 export const ITEMS = [...SKINS, ...FINISHES, ...BURSTS, ...WORLDS];
 
+const PRICE_SCALE = 2;
+
+for (const item of ITEMS) item.price = Math.round((item.price * PRICE_SCALE) / 5) * 5;
+
 export const GIFT_GROUPS = [
   ['Blocks', SKINS],
   ['Finishes', FINISHES],
