@@ -8,7 +8,7 @@ export const GAME = {
   manifestDescription: 'A tap-to-stack tower builder. Stack blocks, earn coins, shop for block styles and skies, and climb the leaderboard.',
   keywords: 'Tower, stack game, block stacking, tap game, web game, browser game, Gabriel Longshaw',
   tagline: "Tap. Stack. Reach higher.",
-  siteUrl: 'https://www.gabriellongshaw.co.uk/projects/Tower/',
+  siteUrl: 'https://www.gabriellongshaw.co.uk/projects/tower/',
   preview: { width: 1200, height: 630, alt: 'Tower: a tall stack of colourful blocks with a sliding block above and a Play button' },
   orientation: null,
 
@@ -27,7 +27,7 @@ export const GAME = {
 
   csp: { play: null },
 
-  release: { repo: 'gabriellongshaw/Tower', tagPrefix: 'v' },
+  release: { repo: 'gabriellongshaw/tower', tagPrefix: 'v' },
 
   copy: {
     players: 'players',
